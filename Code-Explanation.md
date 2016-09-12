@@ -34,7 +34,8 @@ Total Observations in Table: 29092
 ![](https://github.com/anagar20/Credit-Risk-Modeling/blob/master/images/img2.png)
 
     plot(loan_data$age,ylab="Age")
-    https://github.com/anagar20/Credit-Risk-Modeling/blob/master/images/img3.png
+
+![](https://github.com/anagar20/Credit-Risk-Modeling/blob/master/images/img3.png)
 
 In the above image we see that there is an outlier with age>140. In the next step we remove that outlier.
 
