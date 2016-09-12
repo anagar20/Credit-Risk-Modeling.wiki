@@ -15,6 +15,10 @@ Total Observations in Table: 29092
 
 
     CrossTable(loan_data$grade,loan_data$loan_status,prop.r=TRUE,prop.t=FALSE,prop.c=FALSE,prop.chisq=FALSE)
+![](https://github.com/anagar20/Credit-Risk-Modeling/blob/master/images/img13.png)
+
+    hist_1=hist(loan_data$loan_amnt)
+
 
 ![](https://github.com/anagar20/Credit-Risk-Modeling/blob/master/images/img1.png)
 
